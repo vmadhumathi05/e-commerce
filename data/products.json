@@ -1,0 +1,7 @@
+{
+  "products": [
+    {"id": 1, "name": "Modern Chair", "price": 79.99, "image": "https://picsum.photos/seed/chair/400/300"},
+    {"id": 2, "name": "Sleek Lamp", "price": 45.5, "image": "https://picsum.photos/seed/lamp/400/300"},
+    {"id": 3, "name": "Wooden Desk", "price": 149.0, "image": "https://picsum.photos/seed/desk/400/300"}
+  ]
+}
